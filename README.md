@@ -56,14 +56,14 @@ Organize the images for each eye as follows:
 ```text
 images/
 └── participant_001_OD/
-    ├── scan_浅层血管复合体.png
-    ├── scan_深层血管复合体.png
-    └── scan_脉络膜毛细血管层.png
+    ├── example_浅层血管复合体.png
+    ├── example_深层血管复合体.png
+    └── example_脉络膜毛细血管层.png
 ```
 
 Use one image per layer at a consistent spatial resolution. Filename suffixes are configured in `OCTATabularDataset.LAYER_SPECS` in `Code/dataset.py`.
 
-A synthetic, single-eye image example is provided in [`Data/example_eye/`](Data/example_eye/), with one grayscale image for each layer. These artificial patterns illustrate the image format and contain no patient data.
+[`Data/example_eye/`](Data/example_eye/) contains three de-identified OCTA images from the same eye and scan, one per layer (SVC, DVC, and CC). Each image is a 512 × 512 grayscale PNG.
 
 ### Split files and tabular inputs
 
